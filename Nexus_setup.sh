@@ -1,3 +1,4 @@
+## Nexus Artifact repo setup and installtion in linux or Amazon linux 
 sudo yum update -y
 sudo yum install wget -y
 sudo yum install -y java-17-amazon-corretto
