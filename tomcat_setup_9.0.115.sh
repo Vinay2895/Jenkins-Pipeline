@@ -1,4 +1,5 @@
- 
+##Installing Java and Tomcat shell script
+
 #!/bin/bash
 
 sudo yum install java -y
