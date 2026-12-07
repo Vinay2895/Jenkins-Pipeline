@@ -1,3 +1,5 @@
+##After installing tomcat change the configuration to log in web browser (make it secure) 
+
 cd /opt/Apache/webapps/manager/META-INF/
 VIM Context.xml --- here i changed the classname remotecidrrvalve to remoteaddrvalve so it doesnt throw 404 error 
  -----------------------------------------------------
